@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0088-merge-sorted-array) |
 | [0120-triangle](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0120-triangle) |
 | [0134-gas-station](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0134-gas-station) |
+| [0137-single-number-ii](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0137-single-number-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0240-search-a-2d-matrix-ii) |
 | [0275-h-index-ii](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0275-h-index-ii) |
 | [0313-super-ugly-number](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0313-super-ugly-number) |
@@ -441,6 +442,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0137-single-number-ii](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0137-single-number-ii) |
 | [0473-matchsticks-to-square](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0473-matchsticks-to-square) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0847-shortest-path-visiting-all-nodes) |
 | [0996-number-of-squareful-arrays](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0996-number-of-squareful-arrays) |
