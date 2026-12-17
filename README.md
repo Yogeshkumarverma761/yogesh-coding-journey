@@ -247,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0079-word-search) |
 | [0115-distinct-subsequences](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0115-distinct-subsequences) |
 | [0132-palindrome-partitioning-ii](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0132-palindrome-partitioning-ii) |
+| [0165-compare-version-numbers](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0165-compare-version-numbers) |
 | [0171-excel-sheet-column-number](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0171-excel-sheet-column-number) |
 | [0242-valid-anagram](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0242-valid-anagram) |
 | [0282-expression-add-operators](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0282-expression-add-operators) |
@@ -499,6 +500,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0042-trapping-rain-water) |
 | [0088-merge-sorted-array](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0088-merge-sorted-array) |
+| [0165-compare-version-numbers](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0165-compare-version-numbers) |
 | [0443-string-compression](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0443-string-compression) |
 | [0481-magical-string](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0481-magical-string) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0581-shortest-unsorted-continuous-subarray) |
