@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0240-search-a-2d-matrix-ii) |
 | [0275-h-index-ii](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0275-h-index-ii) |
 | [0313-super-ugly-number](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0313-super-ugly-number) |
+| [0321-create-maximum-number](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0321-create-maximum-number) |
 | [0368-largest-divisible-subset](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0368-largest-divisible-subset) |
 | [0396-rotate-function](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0396-rotate-function) |
 | [0406-queue-reconstruction-by-height](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0406-queue-reconstruction-by-height) |
@@ -200,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0134-gas-station](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0134-gas-station) |
+| [0321-create-maximum-number](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0321-create-maximum-number) |
 | [0402-remove-k-digits](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0402-remove-k-digits) |
 | [0410-split-array-largest-sum](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0410-split-array-largest-sum) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0581-shortest-unsorted-continuous-subarray) |
@@ -321,6 +323,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0085-maximal-rectangle) |
+| [0321-create-maximum-number](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0321-create-maximum-number) |
 | [0385-mini-parser](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0385-mini-parser) |
 | [0402-remove-k-digits](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0402-remove-k-digits) |
 | [0456-132-pattern](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0456-132-pattern) |
@@ -501,6 +504,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0042-trapping-rain-water) |
 | [0088-merge-sorted-array](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0088-merge-sorted-array) |
 | [0165-compare-version-numbers](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0165-compare-version-numbers) |
+| [0321-create-maximum-number](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0321-create-maximum-number) |
 | [0443-string-compression](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0443-string-compression) |
 | [0481-magical-string](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0481-magical-string) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0581-shortest-unsorted-continuous-subarray) |
@@ -514,6 +518,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0085-maximal-rectangle) |
+| [0321-create-maximum-number](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0321-create-maximum-number) |
 | [0402-remove-k-digits](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0402-remove-k-digits) |
 | [0456-132-pattern](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0456-132-pattern) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0581-shortest-unsorted-continuous-subarray) |
