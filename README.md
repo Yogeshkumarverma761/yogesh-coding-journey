@@ -200,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1696-jump-game-vi](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/1696-jump-game-vi) |
 | [1786-number-of-restricted-paths-from-first-to-last-node](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/1786-number-of-restricted-paths-from-first-to-last-node) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/1976-number-of-ways-to-arrive-at-destination) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2289-steps-to-make-array-non-decreasing](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/2289-steps-to-make-array-non-decreasing) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -295,6 +296,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1980-find-unique-binary-string](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/1980-find-unique-binary-string) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [2409-count-days-spent-together](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/2409-count-days-spent-together) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/3499-maximize-active-section-with-trade-i) |
