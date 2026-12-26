@@ -172,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0042-trapping-rain-water) |
+| [0072-edit-distance](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0072-edit-distance) |
 | [0085-maximal-rectangle](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0085-maximal-rectangle) |
 | [0115-distinct-subsequences](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0115-distinct-subsequences) |
 | [0120-triangle](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0120-triangle) |
@@ -255,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0008-string-to-integer-atoi](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0008-string-to-integer-atoi) |
 | [0013-roman-to-integer](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0013-roman-to-integer) |
 | [0022-generate-parentheses](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0022-generate-parentheses) |
+| [0072-edit-distance](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0076-minimum-window-substring) |
 | [0079-word-search](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0079-word-search) |
 | [0115-distinct-subsequences](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0115-distinct-subsequences) |
