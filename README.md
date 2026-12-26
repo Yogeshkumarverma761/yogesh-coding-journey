@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0120-triangle](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0120-triangle) |
 | [0134-gas-station](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0134-gas-station) |
 | [0137-single-number-ii](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0137-single-number-ii) |
+| [0139-word-break](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0139-word-break) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0240-search-a-2d-matrix-ii) |
 | [0275-h-index-ii](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0275-h-index-ii) |
 | [0313-super-ugly-number](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0313-super-ugly-number) |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0037-sudoku-solver) |
 | [0076-minimum-window-substring](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0076-minimum-window-substring) |
 | [0138-copy-list-with-random-pointer](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0138-copy-list-with-random-pointer) |
+| [0139-word-break](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0139-word-break) |
 | [0242-valid-anagram](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0242-valid-anagram) |
 | [0355-design-twitter](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0355-design-twitter) |
 | [0480-sliding-window-median](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0480-sliding-window-median) |
@@ -177,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0115-distinct-subsequences](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0115-distinct-subsequences) |
 | [0120-triangle](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0120-triangle) |
 | [0132-palindrome-partitioning-ii](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0132-palindrome-partitioning-ii) |
+| [0139-word-break](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0139-word-break) |
 | [0313-super-ugly-number](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0313-super-ugly-number) |
 | [0368-largest-divisible-subset](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0368-largest-divisible-subset) |
 | [0375-guess-number-higher-or-lower-ii](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0375-guess-number-higher-or-lower-ii) |
@@ -261,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0079-word-search) |
 | [0115-distinct-subsequences](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0115-distinct-subsequences) |
 | [0132-palindrome-partitioning-ii](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0132-palindrome-partitioning-ii) |
+| [0139-word-break](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0139-word-break) |
 | [0165-compare-version-numbers](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0165-compare-version-numbers) |
 | [0171-excel-sheet-column-number](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0171-excel-sheet-column-number) |
 | [0242-valid-anagram](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0242-valid-anagram) |
@@ -719,6 +723,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Trie
 |  |
 | ------- |
+| [0139-word-break](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0139-word-break) |
 | [0676-implement-magic-dictionary](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0676-implement-magic-dictionary) |
 | [1268-search-suggestions-system](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/1268-search-suggestions-system) |
 ## Recursion
@@ -870,5 +875,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Memoization
 |  |
 | ------- |
+| [0139-word-break](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0139-word-break) |
 | [0464-can-i-win](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0464-can-i-win) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
