@@ -312,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3799-word-squares-ii](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/3799-word-squares-ii) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3894-traffic-signal-color](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
 |  |
@@ -394,6 +395,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3345-smallest-divisible-digit-product-i](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3377-digit-operations-to-make-two-integers-equal](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/3377-digit-operations-to-make-two-integers-equal) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3894-traffic-signal-color](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/3894-traffic-signal-color) |
 ## Counting
 |  |
 | ------- |
@@ -517,6 +519,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2289-steps-to-make-array-non-decreasing](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/2289-steps-to-make-array-non-decreasing) |
 | [2295-replace-elements-in-an-array](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/2295-replace-elements-in-an-array) |
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/3653-xor-after-range-multiplication-queries-i) |
+| [3894-traffic-signal-color](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/3894-traffic-signal-color) |
 ## Enumeration
 |  |
 | ------- |
