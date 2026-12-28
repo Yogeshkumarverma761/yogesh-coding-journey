@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/3653-xor-after-range-multiplication-queries-i) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3799-word-squares-ii](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/3799-word-squares-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -147,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1208-get-equal-substrings-within-budget](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/1208-get-equal-substrings-within-budget) |
 | [2256-minimum-average-difference](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/2256-minimum-average-difference) |
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/3653-xor-after-range-multiplication-queries-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Yogeshkumarverma761/yogesh-coding-journey/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Binary Search
 |  |
 | ------- |
